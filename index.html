@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PT Karya Digital Nusantara | Company Profile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --kertas: #F6F8F7;
+    --hutan: #12372F;
+    --daun: #1F5A4C;
+    --amber: #E8A33D;
+    --teks: #1B2421;
+    --redup: #5C6B66;
+    --garis: #D9E1DE;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: var(--teks); background: var(--kertas); line-height: 1.7; }
+  a { color: inherit; }
+  .wadah { width: min(1080px, 92%); margin: 0 auto; }
+  :focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+
+  header { position: sticky; top: 0; background: var(--kertas); border-bottom: 1px solid var(--garis); z-index: 10; }
+  nav { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; gap: 16px; flex-wrap: wrap; }
+  .logo { font-weight: 800; text-decoration: none; color: var(--hutan); }
+  nav ul { display: flex; gap: 22px; list-style: none; }
+  nav ul a { text-decoration: none; font-weight: 500; color: var(--redup); }
+  nav ul a:hover { color: var(--hutan); }
+
+  .hero { background: var(--hutan); color: #fff; padding: 110px 0 100px; }
+  .hero h1 { font-size: clamp(2.4rem, 6vw, 4.6rem); line-height: 1.05; font-weight: 800; max-width: 14ch; letter-spacing: -0.02em; }
+  .hero p { margin-top: 24px; font-size: 1.15rem; max-width: 46ch; color: #C9DAD4; }
+  .tombol { display: inline-block; margin-top: 36px; padding: 14px 28px; background: var(--amber); color: var(--hutan); text-decoration: none; border-radius: 6px; border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+  .tombol:hover { background: #F2B55A; }
+  .hero .sejak { margin-top: 56px; color: #9DB8AF; font-size: .95rem; }
+
+  section { padding: 88px 0; }
+  h2 { font-size: clamp(1.6rem, 3.2vw, 2.3rem); color: var(--hutan); line-height: 1.2; margin-bottom: 28px; }
+  .dua-kolom { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+  .redup { color: var(--redup); max-width: 60ch; }
+
+  .visi-misi { border-left: 4px solid var(--amber); padding-left: 24px; }
+  .visi-misi h3 { color: var(--daun); margin-bottom: 6px; }
+  .visi-misi p, .visi-misi li { color: var(--redup); }
+  .visi-misi ul { padding-left: 18px; }
+
+  #layanan { background: #fff; border-block: 1px solid var(--garis); }
+  .daftar-layanan { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 56px; }
+  .layanan-item { padding: 24px 0; border-top: 1px solid var(--garis); }
+  .layanan-item h3 { color: var(--hutan); margin-bottom: 6px; }
+  .layanan-item p { color: var(--redup); }
+
+  .daftar-tim { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; }
+  .anggota .foto { aspect-ratio: 1; background: var(--daun); color: #fff; display: grid; place-items: center; font-size: 2.6rem; font-weight: 800; border-radius: 6px; margin-bottom: 12px; }
+  .anggota:nth-child(even) .foto { background: var(--hutan); }
+  .anggota strong { display: block; }
+  .anggota span { color: var(--redup); font-size: .95rem; }
+
+  #kontak { background: var(--hutan); color: #fff; }
+  #kontak h2 { color: #fff; }
+  .info-kontak p { color: #C9DAD4; margin-bottom: 14px; }
+  .info-kontak strong { color: #fff; display: block; }
+  form label { display: block; font-weight: 500; margin: 0 0 6px; }
+  form input, form textarea { width: 100%; padding: 12px 14px; border: 1px solid #3C6B5E; border-radius: 6px; background: #0E2D26; color: #fff; font: inherit; margin-bottom: 18px; }
+  form textarea { min-height: 130px; resize: vertical; }
+  form .tombol { margin-top: 0; }
+
+  footer { padding: 24px 0; text-align: center; color: var(--redup); font-size: .9rem; }
+
+  @media (max-width: 760px) {
+    .dua-kolom, .daftar-layanan { grid-template-columns: 1fr; gap: 32px; }
+    .hero { padding: 72px 0; }
+    section { padding: 64px 0; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wadah">
+    <nav aria-label="Menu utama">
+      <a class="logo" href="#">PT Karya Digital Nusantara</a>
+      <ul>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#layanan">Layanan</a></li>
+        <li><a href="#tim">Tim</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wadah">
+      <h1>PT Karya Digital Nusantara</h1>
+      <p>Solusi teknologi yang membantu bisnis bertumbuh.</p>
+      <a class="tombol" href="#kontak">Hubungi kami</a>
+      <p class="sejak">Melayani klien sejak 2020</p>
+    </div>
+  </div>
+
+  <section id="tentang">
+    <div class="wadah dua-kolom">
+      <div>
+        <h2>Tentang perusahaan</h2>
+        <p class="redup">PT Karya Digital Nusantara adalah perusahaan jasa teknologi informasi yang membantu usaha kecil hingga menengah membangun website, aplikasi, dan sistem digital yang mudah dipakai.</p>
+      </div>
+      <div class="visi-misi">
+        <h3>Visi</h3>
+        <p style="margin-bottom:24px">Menjadi mitra teknologi terpercaya bagi pelaku usaha di seluruh Indonesia.</p>
+        <h3>Misi</h3>
+        <ul>
+          <li>Membuat produk digital yang sederhana dan andal.</li>
+          <li>Mendampingi klien dari ide sampai produk berjalan.</li>
+          <li>Mengembangkan tim yang terus belajar.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="layanan">
+    <div class="wadah">
+      <h2>Layanan kami</h2>
+      <div class="daftar-layanan">
+        <div class="layanan-item">
+          <h3>Pembuatan Website</h3>
+          <p>Website perusahaan, toko online, dan landing page yang cepat dan tampil baik di ponsel.</p>
+        </div>
+        <div class="layanan-item">
+          <h3>Aplikasi Mobile</h3>
+          <p>Aplikasi Android dan iOS sesuai kebutuhan operasional bisnis Anda.</p>
+        </div>
+        <div class="layanan-item">
+          <h3>Sistem Informasi</h3>
+          <p>Sistem kasir, inventaris, dan administrasi yang disesuaikan dengan alur kerja Anda.</p>
+        </div>
+        <div class="layanan-item">
+          <h3>Konsultasi IT</h3>
+          <p>Pendampingan memilih teknologi yang tepat sebelum Anda mengeluarkan anggaran.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tim">
+    <div class="wadah">
+      <h2>Tim kami</h2>
+      <div class="daftar-tim">
+        <div class="anggota"><div class="foto" aria-hidden="true">A</div><strong>Andi Pratama</strong><span>Direktur Utama</span></div>
+        <div class="anggota"><div class="foto" aria-hidden="true">S</div><strong>Siti Rahmawati</strong><span>Kepala Teknologi</span></div>
+        <div class="anggota"><div class="foto" aria-hidden="true">B</div><strong>Budi Santoso</strong><span>Desainer Produk</span></div>
+        <div class="anggota"><div class="foto" aria-hidden="true">D</div><strong>Dewi Lestari</strong><span>Manajer Proyek</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <div class="wadah dua-kolom">
+      <div class="info-kontak">
+        <h2>Hubungi kami</h2>
+        <p><strong>Alamat</strong>Jl. Contoh No. 123, Jakarta, Indonesia</p>
+        <p><strong>Email</strong>halo@karyadigital.co.id</p>
+        <p><strong>Telepon</strong>+62 21 0000 0000</p>
+      </div>
+      <!-- Form membuka aplikasi email pengunjung. Ganti alamat email di bawah. -->
+      <form action="mailto:halo@karyadigital.co.id" method="post" enctype="text/plain">
+        <label for="nama">Nama</label>
+        <input type="text" id="nama" name="Nama" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="Email" required>
+        <label for="isi">Pesan</label>
+        <textarea id="isi" name="Pesan" required></textarea>
+        <button class="tombol" type="submit">Kirim pesan</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  &copy; 2026 PT Karya Digital Nusantara. Hak cipta dilindungi.
+</footer>
+
+</body>
+</html>
