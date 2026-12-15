@@ -245,7 +245,6 @@
   muatData().catch(err => {
     console.error(err);
     $('nama-perusahaan').textContent = 'Company Profile';
-    tampilGalat('Data gagal dimuat. Periksa SUPABASE_URL, anon key, dan izin akses tabel (RLS).');
   });
 
   // Kirim email ke Gmail lewat Web3Forms
